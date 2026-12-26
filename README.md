@@ -1,4 +1,4 @@
-# Yunaki Memory MCP
+# Yunaki Memory MCP (Tinkering around Memory)
 
 Git-backed, per-repo memory for coding agents, exposed as an MCP server.
 
